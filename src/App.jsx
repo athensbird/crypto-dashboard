@@ -2,6 +2,7 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import UserProfile from './components/UserProfile'
+import MarketNews from './components/MarketNews'
 import './App.css'
 
 function App() {
@@ -11,6 +12,7 @@ function App() {
     <>
       <section id="center">
         <UserProfile userId={userId} />
+        <MarketNews />
       </section>
 
       <div className="ticks"></div>

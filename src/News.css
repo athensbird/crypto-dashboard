@@ -1,0 +1,29 @@
+.news {
+    width: 80%;
+}
+
+.newsContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.metadata {
+    display: flex;
+    height: 50px;
+    justify-content: space-between;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+.source {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    height: 30px;
+    font-weight: 300;
+}
+
+.newsContent {
+    text-align: left;
+    margin-top: 1rem;
+}
