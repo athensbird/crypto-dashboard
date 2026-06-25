@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+      "allowJs": true,
+      "skipLibCheck": true,
+      "esModuleInterop": true,
+      "allowSyntheticDefaultImports": true,
+      "strict": false, // Start loose, make strict later
+      "jsx": "react-jsx",
+      "noEmit": true
+    },
+    "include": ["src"]
+  }
+  

@@ -1,0 +1,161 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alice",
+            "email": "alice@example.com",
+            "watchlist": [
+                "bitcoin",
+                "ethereum",
+                "solana"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Bob",
+            "email": "bob@example.com",
+            "watchlist": [
+                "dogecoin",
+                "tether"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Lin",
+            "email": "lin@example.com",
+            "watchlist": [
+                "solana",
+                "tron",
+                "tether"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Eloísa",
+            "email": "eloisa@example.com",
+            "watchlist": [
+                "bitcoin",
+                "binancecoin",
+                "ripple"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Mohammed",
+            "email": "mohammed@example.com",
+            "watchlist": [
+                "ethereum",
+                "chainlink",
+                "avalanche"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Sanjay",
+            "email": "sanjay@example.com",
+            "watchlist": [
+                "bitcoin",
+                "chainlink",
+                "dogecoin"
+            ]
+        }
+    ],
+    "coin_details": [
+        {
+            "id": 1,
+            "name": "bitcoin",
+            "curPrice": 63030.00,
+            "change_24h": "-1.20",
+            "marketCap": "1240B"
+        },
+        {
+            "id": 2,
+            "name": "ethereum",
+            "curPrice": 1710.00,
+            "change_24h": "-1.62",
+            "marketCap": "239B"
+        },
+        {
+            "id": 3,
+            "name": "binancecoin",
+            "curPrice": 590.50,
+            "change_24h": "-2.04",
+            "marketCap": "93B"
+        },
+        {
+            "id": 4,
+            "name": "ripple",
+            "curPrice": 1.18,
+            "change_24h": "-2.07",
+            "marketCap": "80B"
+        },
+        {
+            "id": 5,
+            "name": "solana",
+            "curPrice": 69.75,
+            "change_24h": "-1.38",
+            "marketCap": "47B"
+        },
+        {
+            "id": 6,
+            "name": "tron",
+            "curPrice": 0.32,
+            "change_24h": "0.73",
+            "marketCap": "27B"
+        },
+        {
+            "id": 7,
+            "name": "dogecoin",
+            "curPrice": 0.085,
+            "change_24h": "-1.68",
+            "marketCap": "12B"
+        },
+        {
+            "id": 8,
+            "name": "chainlink",
+            "curPrice": 8.03,
+            "change_24h": "-2.40",
+            "marketCap": "4.8B"
+        },
+        {
+            "id": 9,
+            "name": "avalanche",
+            "curPrice": 6.67,
+            "change_24h": "-2.76",
+            "marketCap": "2.6B"
+        },
+        {
+            "id": 10,
+            "name": "tether",
+            "curPrice": 1.00,
+            "change_24h": "0.00",
+            "marketCap": "188B"
+        }
+    ],
+    "market_news": [
+        {
+            "id": 101,
+            "title": "Crypto Markets Face Correction as Fed Signals Hawkish 'Higher for Longer' Stance",
+            "source": "MacroFinance",
+            "timestamp": "2 hours ago",
+            "impact": "bearish",
+            "summary": "Following yesterday's FOMC meeting, the Federal Reserve left interest rates unchanged. A surprisingly hawkish dot-plot projection has dampened institutional risk appetite, dragging Bitcoin below $64,000 and triggering broader asset liquidations."
+        },
+        {
+            "id": 102,
+            "title": "Ethereum Gas Fees Drop to Multi-Year Lows Following 'Glamsterdam' Upgrade",
+            "source": "OnChain Insights",
+            "timestamp": "5 hours ago",
+            "impact": "bullish",
+            "summary": "The highly anticipated mid-2026 network upgrade has successfully gone live, drastically scaling layer-2 throughput toward 10,000 TPS. While native asset spot flows remain subdued, total value locked (TVL) across smart contracts has hit a new yearly high."
+        },
+        {
+            "id": 103,
+            "title": "Stablecoin Issuers Report Record Treasury Inflows Under New Genius Act Compliance",
+            "source": "Regulatory Review",
+            "timestamp": "1 day ago",
+            "impact": "neutral",
+            "summary": "One year after the passage of the landmark U.S. stablecoin framework, compliant issuers like Circle and Tether are showing unprecedented reserve transparency, drawing heavy corporate treasury on-chain operations into digital cash equivalents."
+        }
+    ]
+}
