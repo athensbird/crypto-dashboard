@@ -6,32 +6,45 @@ import UserDetail from "./UserDetail";
 const UserProfile = ({ userId }) => {
     const [user, setUser] = useState({});
     const [error, setError] = useState(null);
+    const [loading, setLoading] = useState(false);
     const [coinDetails, setCoinDetails] = useState({});
 
     useEffect(() => {
-        fetch(`${BASE_ENDPOINT}/users/${userId}`)
-            .then(res => res.json())
-            .then(data => setUser(data))
-            .catch(error => setError(error));
-    }, [])
+        setLoading(true);
+        const timer = setTimeout(() => {
+            fetch(`${BASE_ENDPOINT}/users/${userId}`)
+                .then(res => res.json())
+                .then(data => setUser(data))
+                .catch(error => setError(error));
+
+        }, 3000)
+
+        return () => {
+            setLoading(false);
+            clearTimeout(timer);
+        }
+    }, [userId])
 
     useEffect(() => {
+        setLoading(true);
         if (user.hasOwnProperty('watchlist')) {
             fetch(`${BASE_ENDPOINT}/coin_details/?name=${user.watchlist[0]}`)
                 .then(res => res.json())
                 .then(data => setCoinDetails(data[0]))
-                .catch(error => setError(error));
+                .catch(error => setError(error))
+                .finally(() => setLoading(false));
         }
     }, [user])
 
-    const { id = 0, name = '', email = '' } = user;
-    console.log({coinDetails})
+    console.log({error})
+
+    if (loading && !error) return <p>Loading...</p>
 
     return (
         <div className="userProfile">
-            {error && <p>You have an error! {error}</p>}
-            {user && <UserDetail user={user} />}
-            {coinDetails && <CoinDetail coin={coinDetails} />}
+            {error && <p>You have an error! {error.message}</p>}
+            {Object.keys(user).length > 0 && <UserDetail user={user} />}
+            {Object.keys(coinDetails).length > 0 && <CoinDetail coin={coinDetails} />}
         </div>
     )
 }

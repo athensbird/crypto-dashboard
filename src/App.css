@@ -185,6 +185,7 @@
 }
 
 .userProfile {
+  width: 500px;
   display: grid;
   grid-template-areas: 'userDetail coinDetail';
   grid-template-columns: 40% auto;
