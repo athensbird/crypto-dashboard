@@ -1,4 +1,6 @@
 const FullWatchlistGrid = ({watchlist}) => {
+    if (!watchlist || watchlist.length == 0) return <p>No items in watchlist</p>
+
     return (
         <div className="fullWatchlist">
             <div className="title">
@@ -16,13 +18,13 @@ const FullWatchlistGrid = ({watchlist}) => {
                         </tr>
                     </thead>
                     <tbody>
-                        {watchlist.map(({id, name, price, change_24h, marketCap}) => (
-                            <tr>
+                        {watchlist.filter(coin => coin).map(({id, name, curPrice: price, change_24h, marketCap}) => (
+                            <tr key={id}>
                                 <td>{id}</td>
-                                <td>{name}</td>
-                                <td>{price}</td>
-                                <td>{change_24h}</td>
-                                <td>{marketCap}</td>
+                                <td style={{textTransform: "capitalize"}}>{name}</td>
+                                <td>${price}</td>
+                                <td style={{color: change_24h > 0 ? 'green': 'red'}}>${change_24h}</td>
+                                <td>${marketCap}</td>
                             </tr>
                         ))}
                     </tbody>

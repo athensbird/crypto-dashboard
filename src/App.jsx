@@ -5,7 +5,7 @@ import UserProfile from './components/UserProfile'
 import './App.css'
 
 function App() {
-  const [userId, setUserId] = useState(1)
+  const [userId, setUserId] = useState(3)
 
   return (
     <>

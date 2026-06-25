@@ -185,7 +185,7 @@
 }
 
 .userProfile {
-  width: 500px;
+  width: 800px;
   display: grid;
   grid-template-areas: 'userDetail coinDetail';
   grid-template-columns: 40% auto;
@@ -223,4 +223,22 @@
 .coinPrice {
   display: flex;
   flex-direction: column;
+}
+
+.fullWatchlist {
+  width: 80%;
+}
+
+table {
+  border-collapse: separate; /* Required for border-spacing to work */
+  border-spacing: 5px;
+}
+
+thead th {
+  border-bottom: 1px solid gray;
+}
+
+th {
+  font-weight: 800;
+  text-transform: capitalize;
 }
